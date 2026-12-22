@@ -44,7 +44,7 @@
 #! the monoid $(R,\cdot)$ is called the <Emph>multiplicative group</Emph> of $R$.  
 #! 
 #! The concepts of a subnearring and a nearring homomorphism are defined
-#! by the same way as for rings. In particular,
+#! in the same way as for rings. In particular,
 #! if $\lambda$ is a nearring homomorphism of $(R,+, \cdot)$,
 #! then its kernel $Ker \lambda$ is a subnearring of $(R,+, \cdot)$
 #! whose additive subgroup is normal in $R^+$.
